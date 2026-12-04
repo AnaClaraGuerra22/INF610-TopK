@@ -1,0 +1,44 @@
+{
+  "data_utc": "2026-12-03T15:43:41.893863+00:00",
+  "fonte_notebook_sha256": "ea7ebfb179ee81cff14e91eec29edb60dbdde3e6fbeb5cd6751a9c327b925ef2",
+  "fonte_commit": "7541ea97fccf7e31a7096a5acdcb039613f52d2d",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "semente": 6102026,
+  "modo": "completo",
+  "rodar_pesado": true,
+  "ks_detalhados": [
+    1,
+    5,
+    20,
+    50,
+    100,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200
+  ],
+  "ns_escala": [
+    12000,
+    25000,
+    50000,
+    100000
+  ],
+  "ns_pesados_previstos": [
+    250000,
+    500000,
+    750000,
+    1000000,
+    1250000,
+    1500000,
+    1750000,
+    2000000
+  ],
+  "limite_tempo_s": 30.0,
+  "observacao_limite": "leve: limite indicativo; pesado em Linux/Colab: timeout por processo; Windows: indicativo",
+  "metrica_tempo": "funcao topk completa (selecao + MergeSort), sem contadores",
+  "metrica_memoria": "tracemalloc pico adicional, fora entrada preexistente"
+}
